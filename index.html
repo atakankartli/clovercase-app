@@ -1,14 +1,12 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Clover Case – Kanoodle-Style Ball Puzzle Game for iPhone & iOS</title>
 <meta name="description" content="Looking for Kanoodle on iPhone? Clover Case is a free Kanoodle-style ball puzzle for iOS: 160 levels, triangle and hexagon boards and a daily puzzle.">
 <link rel="canonical" href="https://clovercase.app/">
-<link rel="icon" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<meta name="apple-itunes-app" content="app-id=6792343237">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Clover Case">
 <meta property="og:url" content="https://clovercase.app/">
@@ -17,9 +15,6 @@
 <meta property="og:image" content="https://clovercase.app/img/clover-case-kanoodle-style-ball-puzzle-iphone.jpg">
 <meta property="og:image:alt" content="Clover Case: Kanoodle-style ball puzzle game for iPhone, three screenshots">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" as="image" href="hero/img/case-closed.webp">
-<link rel="stylesheet" href="hero/hero.css">
-<link rel="stylesheet" href="site.css">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -41,131 +36,115 @@
  ]
 }
 </script>
+<meta name="theme-color" content="#08110c">
+<link rel="icon" href="img/favicon.png">
+<meta name="apple-itunes-app" content="app-id=6792343237">
+<link rel="preload" as="font" type="font/woff2" href="fonts/press-start-2p.woff2" crossorigin>
+<link rel="preload" as="image" href="img/game/hero-closed.webp">
+<link rel="stylesheet" href="site.css">
 </head>
-<body>
-<header class="top">
-  <div class="wrap top-in">
-    <a class="brand" href="./"><img src="img/clover-case-icon.png" alt="Clover Case app icon" width="40" height="40"><span>Clover Case</span></a>
-    <nav aria-label="Main">
-      <a href="how-to-play/">How to play</a>
-      <a href="faq/">FAQ</a>
-      <a href="noodle-pop/">Noodle Pop</a>
-      <a class="nav-cta" href="https://apps.apple.com/app/id6792343237">Get the app</a>
-    </nav>
+<body class="cc">
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="./" aria-label="Clover Case home">
+      <svg viewBox="-200 -200 400 400" aria-hidden="true"><g fill="currentColor"><path id="lf" d="M0 0C-28-52-112-96-66-154C-34-184 0-162 0-132C0-162 34-184 66-154C112-96 28-52 0 0Z" transform="rotate(-45) translate(0 -10)"/><use href="#lf" transform="rotate(90)"/><use href="#lf" transform="rotate(180)"/><use href="#lf" transform="rotate(270)"/></g><path d="M4 20C10 90 40 150 96 176" fill="none" stroke="currentColor" stroke-width="18" stroke-linecap="round"/></svg>
+      <span>Clover Case</span>
+    </a>
+    <a class="get" href="https://apps.apple.com/app/id6792343237">Get the app</a>
   </div>
 </header>
 
-
-<!-- hero: scroll-to-open case (placeholder art until the final concept is chosen) -->
-<section class="cch" aria-label="Clover Case">
-  <div class="cch-stage">
-    <div class="cch-room" aria-hidden="true"></div>
-    <div class="cch-case" aria-hidden="true">
-      <img class="cch-halo" src="hero/img/light-halo.webp" alt="">
-      <div class="cch-rays"></div>
-      <img class="cch-base" src="hero/img/case-base.webp" alt="">
-      <img class="cch-lid" src="hero/img/case-lid.webp" alt="">
-      <img class="cch-closed" src="hero/img/case-closed.webp" alt="">
-      <img class="cch-seam" src="hero/img/light-seam.webp" alt="">
-      <div class="cch-flash"></div>
+<main>
+<!-- 1. the case opens as you scroll; headline and App Store button are on screen from the start -->
+<section class="hero" aria-label="Clover Case">
+  <div class="stage grain">
+    <div class="bloom"></div>
+    <div class="product game" aria-hidden="false">
+      <img class="g-base" src="img/game/hero-base.webp" alt="Clover Case, a Kanoodle-style puzzle: the open case with all twelve ball pieces fitted into the board" width="1320" height="2346">
+      <img class="g-lid" src="img/game/hero-lid.webp" alt="" width="1320" height="2346">
+      <img class="g-closed" src="img/game/hero-closed.webp" alt="" width="1320" height="2346">
+      <img class="g-seam" src="img/game/hero-seam-light.webp" alt="" width="1320" height="2346">
     </div>
-    <div class="cch-copy">
-      <div class="cch-line cch-ask" aria-hidden="true"><p class="cch-h">Looking for Kanoodle?</p></div>
-      <div class="cch-line cch-yes">
-        <h1><span class="cch-kick">Looking for Kanoodle?</span> You're in the right place.</h1>
-        <p class="cch-sub">Clover Case is the cozy Kanoodle-style ball puzzle for iPhone.</p>
-        <a class="cch-btn" href="https://apps.apple.com/app/id6792343237">Get it on the App Store</a>
+    <div class="words">
+      <div class="heads">
+        <div class="ask" aria-hidden="true">
+          <p class="eyebrow">The Kanoodle-style puzzle for iPhone</p>
+          <p class="d">Looking for <em>Kanoodle?</em></p>
+        </div>
+        <div class="yes">
+          <p class="eyebrow">Looking for Kanoodle?</p>
+          <h1 class="d">You're in the <em>right place.</em></h1>
+          <p class="p">Clover Case is a Kanoodle-style game for your iPhone: twelve pieces, one small green case, and a board with no hole left over.</p>
+        </div>
       </div>
+      <div class="cta">
+        <a class="btn big" href="https://apps.apple.com/app/id6792343237"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.03-2.9 2.37-4.3 2.48-4.37-1.35-1.98-3.46-2.25-4.2-2.28-1.79-.18-3.5 1.05-4.4 1.05-.91 0-2.31-1.03-3.8-1-1.95.03-3.76 1.14-4.76 2.88-2.03 3.52-.52 8.73 1.46 11.59.97 1.4 2.12 2.97 3.63 2.91 1.46-.06 2.01-.94 3.77-.94s2.26.94 3.8.91c1.57-.03 2.56-1.42 3.52-2.83 1.11-1.62 1.57-3.2 1.59-3.28-.03-.02-3.05-1.17-3.09-4.64zM14.16 4c.8-.98 1.35-2.33 1.2-3.69-1.16.05-2.57.78-3.4 1.75-.74.86-1.4 2.25-1.22 3.57 1.3.1 2.62-.66 3.42-1.63z"/></svg>Get it on the App Store</a>
+        <a class="qr" href="https://apps.apple.com/app/id6792343237" aria-label="Clover Case on the App Store"><img src="img/app-store-qr.png" alt="QR code that opens Clover Case on the App Store" width="116" height="116"><span>On a computer?<br>Scan with your iPhone.</span></a>
+      </div>
+      <p class="fine">Free &nbsp;·&nbsp; iPhone &nbsp;·&nbsp; Plays offline</p>
     </div>
-    <p class="cch-note">Clover Case is an independent game, not affiliated with Educational Insights or Kanoodle®.</p>
-    <div class="cch-hint" aria-hidden="true">scroll to open</div>
+    <div class="rail" aria-hidden="true"><span class="hint">Scroll to open</span><i></i></div>
   </div>
 </section>
 
-<section class="block">
-  <div class="wrap intro">
-    <div>
-      <p class="eyebrow">The Kanoodle-style puzzle for iPhone</p>
-      <h2>The Kanoodle-style puzzle, in your pocket.</h2>
-      <p class="lead">Clover Case is a free Kanoodle-style ball puzzle for iPhone and iOS. Pick up chunky bead pieces, turn and flip them with one finger, and fit every one into the little green case until no hole is left. There is no official Kanoodle app, so we made the game we wanted on our own phones.</p>
-      <p><a class="btn" href="https://apps.apple.com/app/id6792343237">Download on the App Store</a> &nbsp; <a class="btn ghost" href="how-to-play/">How to play</a></p>
-    </div>
-    <div class="intro-card">
-      <img src="img/clover-case-icon.png" alt="Clover Case app icon: a green case with a red ball piece dropping into the holes" width="160" height="160">
-      <h3>Clover Case: Knoodle Puzzle</h3>
-      <p class="meta">Free on iPhone · Rated 4+ · Works offline</p>
-      <a class="btn" href="https://apps.apple.com/app/id6792343237">Get the app</a>
-    </div>
-  </div>
-  <div class="wrap shots">
-    <figure><img src="img/clover-case-kanoodle-style-ball-puzzle-iphone-screenshot.webp" alt="Clover Case Kanoodle-style ball puzzle on iPhone" width="540" height="1173" loading="lazy"><figcaption>Kanoodle-style ball pieces</figcaption></figure>
-    <figure><img src="img/clover-case-hexagon-board-screenshot.webp" alt="Clover Case Kanoodle-style hexagon board" width="540" height="1173" loading="lazy"><figcaption>Hexagon boards</figcaption></figure>
-    <figure><img src="img/clover-case-160-levels-screenshot.webp" alt="Clover Case: 160 Kanoodle-style levels in four difficulties" width="540" height="1173" loading="lazy"><figcaption>160 levels</figcaption></figure>
-    <figure><img src="img/clover-case-daily-puzzle-screenshot.webp" alt="Clover Case daily Kanoodle-style puzzle" width="540" height="1173" loading="lazy"><figcaption>A daily Kanoodle puzzle</figcaption></figure>
-  </div>
-</section>
-
-<section class="block alt">
+<!-- 2. the game, in real screenshots -->
+<section class="sec dark center grain">
   <div class="wrap">
-    <p class="eyebrow">What's inside</p>
-    <h2>Everything you love about Kanoodle, on your iPhone.</h2>
-    <div class="features">
-      <div class="feature"><div class="ico">🟢</div><h3>Real ball pieces</h3><p>Connected beads that you rotate and flip with one finger, just like the travel puzzle.</p></div>
-      <div class="feature"><div class="ico">📘</div><h3>160 Kanoodle-style levels</h3><p>Four difficulties, from relaxing to really hard. Every level is checked by the game's solver.</p></div>
-      <div class="feature"><div class="ico">⬡</div><h3>Three case shapes</h3><p>Rectangle, triangle and hexagon boards that the physical set doesn't have.</p></div>
-      <div class="feature"><div class="ico">📅</div><h3>Daily puzzle</h3><p>The same puzzle for every player each day, starting with 4 pieces placed, with a leaderboard.</p></div>
-      <div class="feature"><div class="ico">🎨</div><h3>Cases and ball packs</h3><p>Collect case skins and ball packs as you play.</p></div>
-      <div class="feature"><div class="ico">✈️</div><h3>Offline, no account</h3><p>Play anywhere. Your progress stays on your phone.</p></div>
+    <p class="eyebrow reveal">The game</p>
+    <h2 class="d m reveal">160 Kanoodle levels. <em>One small green case.</em></h2>
+    <p class="p reveal">Turn and flip twelve ball pieces until every hole is filled. Three case shapes, a new daily puzzle, no account needed.</p>
+    <div class="phones">
+      <figure class="reveal" style="--i:0"><div class="phone"><img src="img/clover-case-gameplay-iphone.webp" alt="Clover Case Kanoodle-style gameplay on iPhone" width="660" height="1434" loading="lazy"></div><figcaption>Play</figcaption></figure>
+      <figure class="reveal" style="--i:1"><div class="phone"><img src="img/clover-case-160-levels-iphone.webp" alt="Clover Case level select on iPhone: 160 levels in four difficulties" width="660" height="1434" loading="lazy"></div><figcaption>160 levels</figcaption></figure>
+      <figure class="reveal" style="--i:2"><div class="phone"><img src="img/clover-case-daily-puzzle-iphone.webp" alt="Clover Case daily Kanoodle puzzle solved on iPhone" width="660" height="1434" loading="lazy"></div><figcaption>Daily puzzle</figcaption></figure>
+    </div>
+    <div class="facts reveal">
+      <div><b>160</b><span>Kanoodle levels</span></div><div><b>4</b><span>Difficulties</span></div><div><b>3</b><span>Case shapes</span></div><div><b>1</b><span>New daily puzzle, every day</span></div>
     </div>
   </div>
 </section>
 
-<section class="block">
+<!-- 3. answers, plain text -->
+<section class="sec on-cream">
   <div class="wrap">
-    <p class="eyebrow">Kanoodle on iPhone and iOS</p>
-    <h2>Quick answers</h2>
-    <div class="faq">
-      <details open><summary>Is there a Kanoodle app for iPhone?</summary><p>There is no official Kanoodle app from Educational Insights on the iPhone App Store. Clover Case is a free Kanoodle-style ball puzzle for iPhone with 160 levels, rectangle, triangle and hexagon boards and a daily puzzle.</p></details>
-      <details open><summary>Can I play a Kanoodle game on iOS?</summary><p>Yes, in Kanoodle-style games. Clover Case runs on iPhone, works offline and needs no account.</p></details>
-      <details><summary>Is Clover Case free? Are there ads?</summary><p>It's free. No ad when you open it, at most one full-screen ad every 3 levels and at least 3 minutes apart, none in the first 3 levels, plus a small banner. One purchase removes ads.</p></details>
-      <details><summary>Is it the official Kanoodle game?</summary><p>No. Clover Case is an independent game inspired by ball-piece packing puzzles. It is not affiliated with Educational Insights.</p></details>
+    <p class="eyebrow reveal">Kanoodle questions</p>
+    <h2 class="d m reveal">Kanoodle on iPhone, <em>answered.</em></h2>
+    <div class="qa reveal">
+      <div><h3>Is there a Kanoodle app for iPhone?</h3><p>There is no official Kanoodle app from Educational Insights on the iPhone App Store. Clover Case is a free Kanoodle-style ball puzzle for iPhone with 160 levels, rectangle, triangle and hexagon boards and a daily puzzle.</p></div>
+      <div><h3>Can I play a Kanoodle game on iOS?</h3><p>Yes, in Kanoodle-style games. Clover Case runs on iPhone, works offline and needs no account.</p></div>
+      <div><h3>Is Clover Case free? Are there ads?</h3><p>It's free. No ad when you open it, at most one full-screen ad every 3 levels and at least 3 minutes apart, none in the first 3 levels, plus a small banner. One purchase removes ads.</p></div>
+      <div><h3>Is it the official Kanoodle game?</h3><p>No. Clover Case is an independent game inspired by ball-piece packing puzzles. It is not affiliated with Educational Insights.</p></div>
     </div>
-    <p style="margin-top:26px"><a href="faq/">All questions →</a></p>
+    <p style="margin-top:20px"><a class="text-link" href="faq/">All questions</a></p>
   </div>
 </section>
 
-<section class="block">
-  <div class="wrap sister">
-    <div>
-      <span class="badge">Sister game</span>
-      <h2 style="margin-top:14px">Noodle Pop</h2>
-      <p class="lead">A cozy candy-colored Kanoodle-style ball puzzle with a tabby cat, 200 levels and a daily puzzle. Same developer, different game.</p>
-      <p><a class="btn" href="noodle-pop/">Meet Noodle Pop</a></p>
+<!-- 4. the one thing to do -->
+<section class="sec finale grain">
+  <div class="wrap">
+    <p class="eyebrow reveal" style="justify-content:center">Free on iPhone &nbsp;·&nbsp; Rated 4+</p>
+    <h2 class="d reveal">Kanoodle, in your pocket. <em>Open the case.</em></h2>
+    <div class="cta reveal">
+      <a class="btn big" href="https://apps.apple.com/app/id6792343237"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.03-2.9 2.37-4.3 2.48-4.37-1.35-1.98-3.46-2.25-4.2-2.28-1.79-.18-3.5 1.05-4.4 1.05-.91 0-2.31-1.03-3.8-1-1.95.03-3.76 1.14-4.76 2.88-2.03 3.52-.52 8.73 1.46 11.59.97 1.4 2.12 2.97 3.63 2.91 1.46-.06 2.01-.94 3.77-.94s2.26.94 3.8.91c1.57-.03 2.56-1.42 3.52-2.83 1.11-1.62 1.57-3.2 1.59-3.28-.03-.02-3.05-1.17-3.09-4.64zM14.16 4c.8-.98 1.35-2.33 1.2-3.69-1.16.05-2.57.78-3.4 1.75-.74.86-1.4 2.25-1.22 3.57 1.3.1 2.62-.66 3.42-1.63z"/></svg>Get it on the App Store</a>
+      <a class="qr" href="https://apps.apple.com/app/id6792343237" aria-label="Clover Case on the App Store"><img src="img/app-store-qr.png" alt="QR code that opens Clover Case on the App Store" width="116" height="116" loading="lazy"><span>On a computer?<br>Scan with your iPhone.</span></a>
     </div>
-    <img class="shot" src="img/noodle-pop-kanoodel-puzzle-screenshot.webp" alt="Noodle Pop: Kanoodel Puzzle gameplay screenshot" width="540" height="1174">
+    <img class="reveal" src="img/game/clover-case-closed-classic.webp" alt="The closed Clover Case, a Kanoodle-style puzzle case with a clover on its lid, held in two hands" width="1100" height="983" loading="lazy">
   </div>
 </section>
+</main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
-    <div>
-      <a class="brand" href="./"><img src="img/clover-case-icon.png" alt="Clover Case app icon" width="32" height="32"><span>Clover Case</span></a>
-      <p>A Kanoodle-style ball puzzle for iPhone, by Ali Atakan Kartlı.</p>
-    </div>
-    <div class="foot-links">
-      <a href="https://apps.apple.com/app/id6792343237">App Store</a>
-      <a href="how-to-play/">How to play</a>
-      <a href="faq/">FAQ</a>
-      <a href="noodle-pop/">Noodle Pop</a>
-      <a href="https://atakankartli.github.io/clover-case-site/kanoodle-solver/">Free Kanoodle solver</a>
-      <a href="https://atakankartli.github.io/clover-case-site/blog/">Blog</a>
-      <a href="https://atakankartli.github.io/clover-case-site/privacy.html">Privacy policy</a>
-      <a href="mailto:atakankartli@gmail.com?subject=Clover%20Case%20support">Support</a>
-    </div>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="https://apps.apple.com/app/id6792343237">App Store</a><a href="how-to-play/">How to play Kanoodle-style puzzles</a><a href="faq/">Kanoodle FAQ</a><a href="noodle-pop/">Noodle Pop</a>
+      <a href="https://atakankartli.github.io/clover-case-site/kanoodle-solver/">Free Kanoodle solver</a><a href="https://atakankartli.github.io/clover-case-site/blog/">Blog</a>
+      <a href="https://atakankartli.github.io/clover-case-site/privacy.html">Privacy policy</a><a href="mailto:atakankartli@gmail.com?subject=Clover%20Case%20support">Support</a>
+    </nav>
+    <p>Kanoodle is a registered trademark of Educational Insights. Clover Case is an independent game and is not affiliated with, sponsored by or endorsed by Educational Insights.</p>
+    <p>Clover Case, a Kanoodle-style ball puzzle for iPhone, by Ali Atakan Kartlı.</p>
   </div>
-  <div class="wrap legal">Kanoodle is a registered trademark of Educational Insights. Clover Case is an independent game and is not affiliated with, sponsored by or endorsed by Educational Insights. All game art is AI-generated.</div>
 </footer>
-
-<script src="hero/hero.js" defer></script>
+<script src="site.js" defer></script>
 </body>
 </html>

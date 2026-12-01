@@ -1,0 +1,46 @@
+@font-face { font-family: "Fredoka"; src: url("../fonts/Fredoka.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+/* Noodle Pop page: same build as the Clover Case site, in Noodle Pop's own colours (plum night, warm cream, candy pink). Loads after ../site.css. */
+body.np { --night: #150a1f; --felt: #20112e; --felt2: #2c1840; --cream: #fff3e8; --paper: #f6e3d6; --ink: #2a1436; --gold: #ff9cc2; --gold2: #ffd3e4; --mute-d: #b6a3c4; --mute-l: #6d5a78; --line-d: rgba(255,156,194,.3); --line-l: rgba(42,20,54,.16); }
+body.np, html:has(body.np) { background: var(--night); }
+.np .on-cream .eyebrow { color: #b8336f; } .np .on-cream .d em, .np .creed em { color: #c2417f; }
+.np .on-cream .text-link:hover { color: #c2417f; border-color: #c2417f; } .np .on-cream .btn:hover { background: #47235b; }
+.np .nav.solid { background: rgba(21,10,31,.74); border-color: rgba(255,156,194,.18); }
+.np .foot { border-color: rgba(255,156,194,.16); color: #9c8aa9; } .np .foot a { color: #d3c3de; }
+.np .big-n { background: linear-gradient(165deg, #fff0c9 6%, #ffb46b 34%, #ff7fb0 66%, #b765e8 98%); -webkit-background-clip: text; background-clip: text; }
+.np .btn { box-shadow: 0 0 0 1px rgba(255,255,255,.2) inset, 0 18px 40px -18px rgba(255,127,176,.8); }
+.np .btn.soon { background: transparent; color: var(--gold2); box-shadow: 0 0 0 1px var(--line-d) inset; cursor: default; } .np .btn.soon:hover { transform: none; background: transparent; }
+.np .phone { background: linear-gradient(145deg, #5a4168, #1c0f27 40%, #3d2a4b); }
+
+/* hero */
+.np-hero { position: relative; min-height: 100vh; min-height: 100svh; display: flex; align-items: center; overflow: hidden; padding: 110px 0 70px;
+  background: radial-gradient(80% 70% at 72% 58%, #5a2d77 0%, #33184a 34%, var(--night) 78%); }
+.np-hero .wrap { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 3vw; position: relative; }
+.np-hero .logo { width: min(100%, 430px); margin: 0 0 clamp(18px, 3vh, 34px) -14px; filter: drop-shadow(0 26px 30px rgba(0,0,0,.45)); }
+.np-hero .cat { position: relative; justify-self: center; width: min(100%, 78vh, 640px); }
+.np-hero .cat > img:not(.orb) { position: relative; z-index: 2; width: 100%; filter: drop-shadow(0 50px 50px rgba(0,0,0,.5)); }
+.np-hero .cat::before { content: ""; position: absolute; inset: 4% -6% -2% -6%; border-radius: 50%; background: radial-gradient(closest-side, rgba(255,170,205,.4), rgba(190,110,255,.14) 55%, transparent 74%); }
+.np-hero .row { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; margin-top: clamp(26px, 4.4vh, 46px); }
+.orb { position: absolute; z-index: 1; width: var(--s, 90px); filter: drop-shadow(0 18px 18px rgba(0,0,0,.4)); animation: bob 7s ease-in-out infinite; animation-delay: var(--d, 0s); }
+.orb.front { z-index: 3; } @keyframes bob { 50% { transform: translateY(-16px) rotate(8deg); } }
+
+.np-balls { display: flex; justify-content: center; gap: clamp(8px, 1.6vw, 26px); margin-top: clamp(40px, 7vh, 80px); flex-wrap: wrap; }
+.np-balls img { width: clamp(46px, 6.4vw, 104px); filter: drop-shadow(0 16px 14px rgba(42,20,54,.25)); transition: transform .7s var(--ease); } .np-balls img:hover { transform: translateY(-14px) scale(1.08); }
+.np-duo-phone { width: min(100%, 340px); margin: 0 auto; }
+.np video { display: block; width: 100%; border-radius: 11.5% / 5.4%; }
+.np-cat { display: grid; grid-template-columns: .8fr 1.2fr; gap: clamp(30px, 6vw, 100px); align-items: center; } .np-cat img { width: min(100%, 460px); margin: 0 auto; filter: drop-shadow(0 40px 40px rgba(42,20,54,.25)); }
+
+@media (max-width: 899px), (max-aspect-ratio: 1/1) {
+  .np-hero .wrap { grid-template-columns: 1fr; text-align: center; } .np-hero .logo { margin: 0 auto 20px; width: min(78%, 340px); } .np-hero .row { justify-content: center; } .np-hero .eyebrow { justify-content: center; }
+  .np-hero .p { margin-left: auto; margin-right: auto; } .np-hero .eyebrow::before { display: none; } .np-hero .cat { width: min(78%, 46vh); margin-top: 20px; } .np-cat { grid-template-columns: 1fr; text-align: center; } .np-cat .eyebrow { justify-content: center; } .np-cat .p { margin-left: auto; margin-right: auto; }
+}
+@media (prefers-reduced-motion: reduce) { .orb { animation: none; } }
+
+/* ---- Noodle Pop type: the game's own font (Fredoka) everywhere; no italic, emphasis is colour only ---- */
+body.np { --serif: "Fredoka", system-ui, sans-serif; --sans: "Fredoka", system-ui, sans-serif; }
+.np .d { font-weight: 700; letter-spacing: -.012em; line-height: 1.02; font-size: clamp(44px, 6.4vw, 112px); } .np .d.m { font-size: clamp(36px, 4.7vw, 80px); } .np .d.s { font-size: clamp(27px, 3vw, 48px); font-weight: 600; }
+.np .d em, .np .creed em { font-style: normal; letter-spacing: inherit; }
+.np .creed { font-weight: 600; letter-spacing: -.01em; line-height: 1.14; font-size: clamp(28px, 3.9vw, 64px); }
+.np .big-n { font-weight: 700; letter-spacing: -.03em; line-height: .86; }
+.np .p { font-weight: 400; font-size: clamp(17px, 1.3vw, 21px); line-height: 1.5; } .np .eyebrow { font-weight: 600; font-size: 12.5px; letter-spacing: .2em; }
+.np .btn, .np .text-link { font-weight: 600; font-size: 15.5px; } .np .brand { font-weight: 700; font-size: 23px; } .np .nav a.l, .np .nav .get { font-weight: 600; font-size: 12.5px; }
+.np .facts b { font-weight: 700; } .np .facts span, .np .phones figcaption { font-weight: 600; font-size: 12px; } .np .qa h3 { font-weight: 600; font-size: clamp(22px, 1.9vw, 28px); } .np .qa p { font-size: 17px; }
