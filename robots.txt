@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://clovercase.app/sitemap.xml
+Sitemap: https://www.clovercase.app/sitemap.xml

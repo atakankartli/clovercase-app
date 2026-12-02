@@ -1,20 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://clovercase.app/</loc><lastmod>2026-11-30</lastmod>
-    <image:image><image:loc>https://clovercase.app/img/clover-case-kanoodle-style-ball-puzzle-iphone.jpg</image:loc></image:image>
-    <image:image><image:loc>https://clovercase.app/img/clover-case-kanoodle-style-ball-puzzle-iphone-screenshot.webp</image:loc></image:image>
-    <image:image><image:loc>https://clovercase.app/img/clover-case-hexagon-board-screenshot.webp</image:loc></image:image>
-    <image:image><image:loc>https://clovercase.app/img/clover-case-160-levels-screenshot.webp</image:loc></image:image>
-    <image:image><image:loc>https://clovercase.app/img/clover-case-daily-puzzle-screenshot.webp</image:loc></image:image>
-    <image:image><image:loc>https://clovercase.app/img/clover-case-icon.png</image:loc></image:image>
+  <url><loc>https://www.clovercase.app/</loc><lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://www.clovercase.app/img/clover-case-kanoodle-style-ball-puzzle-iphone.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.clovercase.app/img/clover-case-kanoodle-style-ball-puzzle-iphone-screenshot.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.clovercase.app/img/clover-case-hexagon-board-screenshot.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.clovercase.app/img/clover-case-160-levels-screenshot.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.clovercase.app/img/clover-case-daily-puzzle-screenshot.webp</image:loc></image:image>
+    <image:image><image:loc>https://www.clovercase.app/img/clover-case-icon.png</image:loc></image:image>
   </url>
-  <url><loc>https://clovercase.app/faq/</loc><lastmod>2026-11-30</lastmod>
-    <image:image><image:loc>https://clovercase.app/img/clover-case-kanoodle-style-ball-puzzle-iphone-screenshot.webp</image:loc></image:image>
+  <url><loc>https://www.clovercase.app/faq/</loc><lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://www.clovercase.app/img/clover-case-kanoodle-style-ball-puzzle-iphone-screenshot.webp</image:loc></image:image>
   </url>
-  <url><loc>https://clovercase.app/how-to-play/</loc><lastmod>2026-11-30</lastmod>
-    <image:image><image:loc>https://clovercase.app/img/clover-case-hexagon-board-screenshot.webp</image:loc></image:image>
+  <url><loc>https://www.clovercase.app/how-to-play/</loc><lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://www.clovercase.app/img/clover-case-hexagon-board-screenshot.webp</image:loc></image:image>
   </url>
-  <url><loc>https://clovercase.app/noodle-pop/</loc><lastmod>2026-11-30</lastmod>
-    <image:image><image:loc>https://clovercase.app/img/noodle-pop-kanoodel-puzzle-screenshot.webp</image:loc></image:image>
+  <url><loc>https://www.clovercase.app/noodle-pop/</loc><lastmod>2026-11-30</lastmod>
+    <image:image><image:loc>https://www.clovercase.app/img/noodle-pop-kanoodel-puzzle-screenshot.webp</image:loc></image:image>
   </url>
 </urlset>
