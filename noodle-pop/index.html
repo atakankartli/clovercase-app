@@ -30,6 +30,7 @@
 <header class="nav">
   <div class="wrap nav-in">
     <a class="brand" href="./" aria-label="Noodle Pop"><img src="img/noodle-pop-icon.png" alt="" width="30" height="30" style="border-radius:8px"><span>Noodle Pop</span></a>
+    <a class="l" href="#daily">Daily puzzle</a>
     <a class="l" href="#levels">Levels</a>
     <a class="l" href="#kanoodle">Kanoodle questions</a>
     <a class="l" href="../">Clover Case</a>
@@ -47,7 +48,7 @@
       <p class="p reveal">Noodle Pop is a Kanoodle-style ball puzzle with candy-coloured pieces, a soft little room and a tabby cat who watches you think.</p>
       <div class="row reveal">
         <a class="btn" href="https://apps.apple.com/app/id6840720813">Free on the App Store</a>
-        <a class="text-link" href="../">Play Clover Case today</a>
+        <a class="text-link" href="#daily">Play today's puzzle here</a>
       </div>
     </div>
     <div class="cat reveal">
@@ -57,6 +58,22 @@
       <img class="orb front" style="--s:10%;left:2%;bottom:4%;--d:-4.5s" src="img/ball-red.webp" alt="">
       <img class="orb" style="--s:7%;left:20%;top:-3%;--d:-5.5s" src="img/ball-lime.webp" alt="">
       <img src="img/noodle-pop-cat-holding-case.webp" alt="The Noodle Pop tabby cat holding the green Kanoodle-style puzzle case" width="992" height="1300">
+    </div>
+  </div>
+</section>
+
+<section class="sec darker center grain" id="daily">
+  <div class="wrap">
+    <p class="eyebrow">Today's puzzle</p>
+    <h2 class="d m">Play today's <em>daily puzzle.</em></h2>
+    <p class="p">Drag the candy balls into the case until no hole is left. Tap a piece to turn it. A new one every day, the same for everyone.</p>
+    <span class="npd-date"></span>
+    <div class="npd" id="np-daily">
+      <div class="npd-board" aria-label="Puzzle board, 5 by 4 holes"></div>
+      <div class="npd-tray" aria-label="Pieces"></div>
+      <p class="npd-msg" aria-live="polite"></p>
+      <div class="npd-tools"><button type="button" data-act="turn">Turn</button><button type="button" data-act="flip">Flip</button><button type="button" data-act="reset">Start over</button></div>
+      <a class="btn npgiant" href="https://apps.apple.com/app/id6840720813"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.03-2.9 2.37-4.3 2.48-4.37-1.35-1.98-3.46-2.25-4.2-2.28-1.79-.18-3.5 1.05-4.4 1.05-.91 0-2.31-1.03-3.8-1-1.95.03-3.76 1.14-4.76 2.88-2.03 3.52-.52 8.73 1.46 11.59.97 1.4 2.12 2.97 3.63 2.91 1.46-.06 2.01-.94 3.77-.94s2.26.94 3.8.91c1.57-.03 2.56-1.42 3.52-2.83 1.11-1.62 1.57-3.2 1.59-3.28-.03-.02-3.05-1.17-3.09-4.64zM14.16 4c.8-.98 1.35-2.33 1.2-3.69-1.16.05-2.57.78-3.4 1.75-.74.86-1.4 2.25-1.22 3.57 1.3.1 2.62-.66 3.42-1.63z"/></svg><span>Download on the App Store<small>Free · iPhone · 200 levels</small></span></a>
     </div>
   </div>
 </section>
@@ -152,7 +169,8 @@
   <div class="wrap">
     <p class="eyebrow reveal" style="justify-content:center">Free on iPhone</p>
     <h2 class="d reveal">Your cozy <em>Kanoodle game.</em></h2>
-    <div class="row reveal"><a class="btn" href="https://apps.apple.com/app/id6840720813">Free on the App Store</a><a class="text-link" href="../">Play Clover Case today</a></div>
+    <a class="btn npgiant" href="https://apps.apple.com/app/id6840720813"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.03-2.9 2.37-4.3 2.48-4.37-1.35-1.98-3.46-2.25-4.2-2.28-1.79-.18-3.5 1.05-4.4 1.05-.91 0-2.31-1.03-3.8-1-1.95.03-3.76 1.14-4.76 2.88-2.03 3.52-.52 8.73 1.46 11.59.97 1.4 2.12 2.97 3.63 2.91 1.46-.06 2.01-.94 3.77-.94s2.26.94 3.8.91c1.57-.03 2.56-1.42 3.52-2.83 1.11-1.62 1.57-3.2 1.59-3.28-.03-.02-3.05-1.17-3.09-4.64zM14.16 4c.8-.98 1.35-2.33 1.2-3.69-1.16.05-2.57.78-3.4 1.75-.74.86-1.4 2.25-1.22 3.57 1.3.1 2.62-.66 3.42-1.63z"/></svg><span>Download on the App Store<small>Free · iPhone · 200 levels</small></span></a>
+    <div class="row reveal" style="justify-content:center"><a class="text-link" href="../">Play Clover Case today</a></div>
     <img class="reveal float" data-speed=".04" style="width:min(46vw,420px)" src="img/noodle-pop-cat-thinking.webp" alt="The Noodle Pop tabby cat thinking" width="770" height="900" loading="lazy">
   </div>
 </section>
@@ -166,5 +184,6 @@
   </div>
 </footer>
 <script src="../site.js" defer></script>
+<script src="np-play.js" defer></script>
 </body>
 </html>

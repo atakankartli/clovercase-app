@@ -44,3 +44,27 @@ body.np { --serif: "Fredoka", system-ui, sans-serif; --sans: "Fredoka", system-u
 .np .p { font-weight: 400; font-size: clamp(17px, 1.3vw, 21px); line-height: 1.5; } .np .eyebrow { font-weight: 600; font-size: 12.5px; letter-spacing: .2em; }
 .np .btn, .np .text-link { font-weight: 600; font-size: 15.5px; } .np .brand { font-weight: 700; font-size: 23px; } .np .nav a.l, .np .nav .get { font-weight: 600; font-size: 12.5px; }
 .np .facts b { font-weight: 700; } .np .facts span, .np .phones figcaption { font-weight: 600; font-size: 12px; } .np .qa h3 { font-weight: 600; font-size: clamp(22px, 1.9vw, 28px); } .np .qa p { font-size: 17px; }
+
+/* ---- daily web puzzle (np-play.js) ---- */
+.npd-p, .npd-board { --c: clamp(46px, 11.8vw, 78px); --pad: 14px; }
+.npd { display: flex; flex-direction: column; align-items: center; gap: 22px; margin-top: clamp(28px, 5vh, 52px); user-select: none; -webkit-user-select: none; }
+.npd-date { display: inline-block; margin-top: 14px; padding: .55em 1.1em; border-radius: 99px; background: rgba(255,156,194,.14); color: var(--gold2); font: 600 14px/1 var(--sans); }
+.npd-board { position: relative; display: grid; grid-template-columns: repeat(5, var(--c)); padding: var(--pad); border-radius: 30px; background: linear-gradient(160deg, #ffd9e8, #f7b6d1); box-shadow: 0 0 0 4px #fff3e8, 0 0 0 9px #c2417f, 0 44px 70px -26px rgba(0,0,0,.8); }
+.npd-h { width: var(--c); height: var(--c); position: relative; } .npd-h::after { content: ""; position: absolute; inset: 20%; border-radius: 50%; background: #d88aad; box-shadow: inset 0 4px 6px rgba(90,20,60,.45); }
+.npd-tray { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 16px 24px; max-width: 760px; min-height: 90px; }
+.npd-tray .npd-p { --c: clamp(28px, 6.6vw, 46px); }
+.npd-p { position: relative; width: calc(var(--w) * var(--c)); height: calc(var(--h) * var(--c)); cursor: grab; touch-action: none; border-radius: 12px; }
+.npd-p.on { position: absolute; } .npd-p.drag { position: fixed; z-index: 99; cursor: grabbing; --c: clamp(46px, 11.8vw, 78px); filter: drop-shadow(0 20px 16px rgba(0,0,0,.45)); }
+.npd-p.sel { outline: 3px dashed var(--gold); outline-offset: 6px; }
+.npd-p b { position: absolute; width: var(--c); height: var(--c); padding: 3%; } .npd-p b::before { content: ""; display: block; width: 100%; height: 100%; background: var(--img) center / contain no-repeat; filter: drop-shadow(0 3px 3px rgba(60,10,40,.35)); }
+.npd-tools { display: flex; gap: 12px; flex-wrap: wrap; justify-content: center; }
+.npd-tools button { font: 600 16px/1 var(--sans); color: var(--cream); background: rgba(255,255,255,.06); border: 2px solid var(--line-d); border-radius: 99px; padding: .8em 1.4em; cursor: pointer; } .npd-tools button:hover { border-color: var(--gold); color: var(--gold2); }
+.npd-msg { min-height: 1.6em; margin: 0; max-width: 34em; font: 500 clamp(16px, 1.3vw, 19px)/1.5 var(--sans); color: var(--mute-d); }
+#np-daily.won .npd-msg { color: var(--gold2); font-weight: 600; }
+#np-daily.won .npd-board { animation: npdwin .9s var(--ease); } @keyframes npdwin { 40% { transform: scale(1.06) rotate(-1.5deg); } }
+#np-daily.won .btn.npgiant { animation: npdpulse 1.4s ease-in-out infinite; } @keyframes npdpulse { 50% { transform: scale(1.04); } }
+
+/* ---- the giant App Store button ---- */
+.np .btn.npgiant { display: flex; justify-content: center; align-items: center; gap: .7em; width: min(100%, 860px); margin: clamp(30px, 5vh, 60px) auto 0; padding: .9em 1em .85em; border-radius: 28px; font: 700 clamp(26px, 4vw, 52px)/1.05 var(--sans); letter-spacing: -.01em; background: linear-gradient(180deg, #ff9cc2, #ff6fa8); color: #2a1436; box-shadow: 0 9px 0 #a52a63, 0 44px 90px -26px rgba(255,111,168,.95); text-align: left; }
+.np .btn.npgiant svg { width: 1.5em; height: 1.5em; flex: none; } .np .btn.npgiant small { display: block; font-size: .36em; font-weight: 600; letter-spacing: .02em; opacity: .75; margin-top: .3em; }
+.np .btn.npgiant:hover { background: linear-gradient(180deg, #ffc0d8, #ff86b6); transform: translateY(-3px); box-shadow: 0 12px 0 #a52a63, 0 50px 100px -26px rgba(255,111,168,1); } .np .btn.npgiant:active { transform: translateY(6px); box-shadow: 0 3px 0 #a52a63; }
