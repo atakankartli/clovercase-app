@@ -1,7 +1,8 @@
-/* Clover Case site. Deep felt green, warm cream, a gold hairline; type is the game's own font (Press Start 2P). The Noodle Pop page swaps in its own font (Fredoka) in noodle-pop/np.css. */
-@font-face { font-family: "Press Start 2P"; src: url("fonts/press-start-2p.woff2") format("woff2"); font-display: swap; }
+/* Clover Case site. Deep felt green, warm cream, a gold hairline; type is Bricolage Grotesque, set bold. The Noodle Pop page swaps in its own font (Fredoka) in noodle-pop/np.css. */
+@font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage-latin-ext.woff2") format("woff2"); font-weight: 400 800; font-stretch: 100%; font-display: swap; unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Bricolage Grotesque"; src: url("fonts/bricolage-latin.woff2") format("woff2"); font-weight: 400 800; font-stretch: 100%; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 :root { --night: #08110c; --felt: #0d1c13; --felt2: #12281b; --cream: #f4eee1; --paper: #ebe3d1; --ink: #14221a; --gold: #d6b25c; --gold2: #f1d998; --mute-d: #93a698; --mute-l: #5c6a5f; --line-d: rgba(214,178,92,.28); --line-l: rgba(20,34,26,.16);
-  --serif: "Press Start 2P", ui-monospace, monospace; --sans: "Press Start 2P", ui-monospace, monospace; --ease: cubic-bezier(.19,.8,.22,1); }
+  --serif: "Bricolage Grotesque", system-ui, sans-serif; --sans: "Bricolage Grotesque", system-ui, sans-serif; --ease: cubic-bezier(.19,.8,.22,1); }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; background: var(--night); }
 body { margin: 0; font-family: var(--sans); color: var(--cream); background: var(--night); -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility; }
@@ -136,56 +137,57 @@ img { display: block; max-width: 100%; height: auto; } a { color: inherit; }
 /* the game art ends at the wrists: fade the cut instead of showing a hard edge */
 
 
-/* ---- Clover Case type: the game's pixel font everywhere. It is wide and has no italic, so sizes are smaller and emphasis is colour only. ---- */
-.cc .d { font-size: clamp(22px, 3.3vw, 58px); line-height: 1.34; letter-spacing: -.035em; text-shadow: 0 .09em 0 rgba(0,0,0,.4); } .cc.cc .on-cream .d { text-shadow: 0 .08em 0 rgba(20,34,26,.14); }
+/* ---- Clover Case type: one bold grotesque. Headings at 800, running text at 500; emphasis is colour, not italic. ---- */
+.cc { font-weight: 500; font-optical-sizing: auto; }
+.cc .d { font-weight: 800; font-size: clamp(40px, 5.6vw, 96px); line-height: 1.02; letter-spacing: -.03em; text-shadow: 0 .055em 0 rgba(0,0,0,.4); } .cc.cc .on-cream .d { text-shadow: none; }
 .cc .d em, .cc .creed em { font-style: normal; letter-spacing: inherit; }
-.cc .d.m { font-size: clamp(19px, 2.5vw, 44px); } .cc .d.s { font-size: clamp(14px, 1.45vw, 24px); line-height: 1.5; }
-.cc .words .d { font-size: clamp(24px, 3.45vw, 64px); line-height: 1.4; }
-.cc .creed { font-size: clamp(15px, 2vw, 34px); line-height: 1.62; letter-spacing: -.03em; max-width: 30em; }
-.cc .big-n { font-size: clamp(74px, 12.5vw, 220px); line-height: 1; letter-spacing: -.06em; margin-left: 0; }
-.cc .eyebrow { font-size: 10px; letter-spacing: .08em; line-height: 1.6; }
-.cc .p { font-size: clamp(13px, 1.12vw, 17px); line-height: 2.15; letter-spacing: -.01em; max-width: 36em; }
-.cc .btn { font-size: 11px; font-weight: 400; letter-spacing: 0; padding: 1.35em 1.7em 1.2em; border-radius: 12px; } .cc .text-link { font-size: 11px; font-weight: 400; letter-spacing: 0; padding-bottom: 8px; }
-.cc .brand { font-size: 14px; } .cc .nav a.l { font-size: 9.5px; letter-spacing: .04em; } .cc .nav .get { font-size: 9.5px; letter-spacing: 0; border-radius: 10px; padding: 1.15em 1.3em 1em; }
-.cc .rail { font-size: 9px; letter-spacing: .06em; } .cc .rail .legal { font-size: 8.5px; line-height: 1.8; }
-.cc .facts b { font-size: clamp(24px, 2.6vw, 40px); } .cc .facts span { font-size: 9.5px; letter-spacing: .04em; line-height: 1.7; }
-.cc .trio figcaption { font-size: clamp(12px, 1.1vw, 16px); } .cc .trio figcaption small { font-size: 8.5px; letter-spacing: .04em; } .cc .phones figcaption { font-size: 9.5px; letter-spacing: .04em; }
-.cc .qa h3 { font-size: clamp(14px, 1.25vw, 18px); line-height: 1.6; letter-spacing: -.02em; margin-bottom: 16px; } .cc .qa p { font-size: clamp(12.5px, 1vw, 15px); line-height: 2.2; max-width: 34em; }
-.cc .foot { font-size: 11px; line-height: 2.2; }
-@media (max-width: 899px), (max-aspect-ratio: 1/1) { .cc .words .d { font-size: clamp(19px, 5.6vw, 30px); } .cc .d { font-size: clamp(19px, 5.6vw, 30px); } .cc .d.m { font-size: clamp(17px, 4.8vw, 26px); } .cc .creed { font-size: clamp(14px, 3.9vw, 20px); } .cc .big-n { font-size: 22vw; } }
+.cc .d.m { font-size: clamp(32px, 4.2vw, 70px); } .cc .d.s { font-size: clamp(22px, 2.2vw, 34px); line-height: 1.18; }
+.cc .words .d { font-size: clamp(44px, 6vw, 108px); line-height: 1; }
+.cc .creed { font-weight: 700; font-size: clamp(24px, 3vw, 50px); line-height: 1.2; letter-spacing: -.025em; max-width: 22em; }
+.cc .big-n { font-weight: 800; font-size: clamp(120px, 19vw, 330px); line-height: .9; letter-spacing: -.05em; margin-left: 0; }
+.cc .eyebrow { font-weight: 700; font-size: 13px; letter-spacing: .14em; line-height: 1.3; }
+.cc .p { font-weight: 500; font-size: clamp(16px, 1.3vw, 20px); line-height: 1.55; letter-spacing: -.005em; max-width: 34em; }
+.cc .btn { font-size: 15px; font-weight: 700; letter-spacing: 0; padding: 1.05em 1.6em; border-radius: 12px; } .cc .text-link { font-size: 15px; font-weight: 700; letter-spacing: 0; padding-bottom: 6px; }
+.cc .brand { font-size: 21px; font-weight: 800; letter-spacing: -.02em; } .cc .nav a.l { font-size: 12.5px; font-weight: 700; letter-spacing: .1em; } .cc .nav .get { font-size: 12.5px; font-weight: 700; letter-spacing: .06em; border-radius: 10px; padding: .95em 1.3em; }
+.cc .rail { font-size: 11.5px; font-weight: 700; letter-spacing: .16em; } .cc .rail .legal { font-size: 12px; font-weight: 500; letter-spacing: 0; line-height: 1.45; }
+.cc .facts b { font-weight: 800; font-size: clamp(34px, 3.6vw, 56px); letter-spacing: -.03em; } .cc .facts span { font-size: 12px; font-weight: 700; letter-spacing: .12em; line-height: 1.4; }
+.cc .trio figcaption { font-weight: 800; font-size: clamp(20px, 1.8vw, 28px); letter-spacing: -.02em; } .cc .trio figcaption small { font-size: 11.5px; font-weight: 700; letter-spacing: .12em; } .cc .phones figcaption { font-size: 12px; font-weight: 700; letter-spacing: .12em; }
+.cc .qa h3 { font-weight: 800; font-size: clamp(20px, 1.7vw, 26px); line-height: 1.2; letter-spacing: -.02em; margin-bottom: 12px; } .cc .qa p { font-size: clamp(15.5px, 1.15vw, 17px); line-height: 1.6; max-width: 34em; }
+.cc .foot { font-size: 13.5px; line-height: 1.7; }
+@media (max-width: 899px), (max-aspect-ratio: 1/1) { .cc .words .d { font-size: clamp(34px, 10vw, 50px); } .cc .d { font-size: clamp(32px, 9vw, 46px); } .cc .d.m { font-size: clamp(27px, 7.4vw, 38px); } .cc .creed { font-size: clamp(21px, 5.6vw, 28px); } .cc .big-n { font-size: 30vw; } }
 
 /* single pieces, wall of boards, ball close-ups: the game's pixels stay hard-edged */
 .cc .pieces img { image-rendering: pixelated; width: auto; max-width: 70%; max-height: 54%; filter: drop-shadow(0 10px 0 rgba(20,34,26,.12)); }
-.cc .pieces span { font-size: 8.5px; }
+.cc .pieces span { font-size: 11px; font-weight: 700; }
 .wall { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(8px, 1vw, 16px); }
 .wall img { width: 100%; border-radius: 10px; box-shadow: 0 0 0 2px #3f9149, 0 0 0 5px #17361c, 0 18px 30px -10px rgba(0,0,0,.6); }
 .trio img.tile { border-radius: 14px; image-rendering: pixelated; box-shadow: 0 0 0 2px #3f9149, 0 0 0 6px #17361c, 0 30px 50px -20px rgba(0,0,0,.7); filter: none; margin-bottom: 22px; }
 .finale { padding-bottom: 0; } .finale img { margin-bottom: 0; filter: none; }
 .sec.on-cream[style*="padding-top:0"] { padding-top: 0; }
-@media (max-width: 899px), (max-aspect-ratio: 1/1) { .wall { grid-template-columns: 1fr 1fr; } .cc .p { font-size: 13px; } .cc .qa p { font-size: 12.5px; } }
+@media (max-width: 899px), (max-aspect-ratio: 1/1) { .wall { grid-template-columns: 1fr 1fr; } .cc .p { font-size: 16px; } .cc .qa p { font-size: 15.5px; } }
 
 /* ---- text pages (FAQ, How to play) ---- */
 .page-top { position: relative; padding: clamp(140px, 22vh, 230px) 0 clamp(60px, 9vh, 110px); background: radial-gradient(90% 120% at 80% 100%, #1a3a27 0%, #10241a 40%, var(--night) 80%); }
-.page-top .d { max-width: 22em; } .page-top .p { color: #c9d6cb; max-width: 40em; } .page-top .p strong { color: var(--gold2); font-weight: 400; }
+.page-top .d { max-width: 22em; } .page-top .p { color: #c9d6cb; max-width: 40em; } .page-top .p strong { color: var(--gold2); font-weight: 700; }
 .article { padding-top: clamp(60px, 9vh, 110px); }
 .cols { display: grid; grid-template-columns: minmax(0, 1fr) clamp(260px, 26vw, 380px); gap: clamp(40px, 6vw, 110px); align-items: start; }
-.prose h2 { margin: 2.6em 0 0; padding-top: 1.5em; border-top: 1px solid var(--line-l); font: 400 clamp(15px, 1.4vw, 21px)/1.6 var(--serif); letter-spacing: -.03em; } .prose > h2:first-child { margin-top: 0; }
-.prose h3 { margin: 2em 0 0; font: 400 clamp(13px, 1.1vw, 16px)/1.7 var(--serif); letter-spacing: -.02em; color: #2f7a43; }
-.prose p, .prose li, .prose td, .prose th { font: 400 clamp(13px, 1.02vw, 15.5px)/2.2 var(--sans); letter-spacing: -.01em; color: #3c4a40; }
+.prose h2 { margin: 2.6em 0 0; padding-top: 1.5em; border-top: 1px solid var(--line-l); font: 800 clamp(23px, 2.1vw, 32px)/1.15 var(--serif); letter-spacing: -.025em; } .prose > h2:first-child { margin-top: 0; }
+.prose h3 { margin: 2em 0 0; font: 800 clamp(18px, 1.45vw, 22px)/1.3 var(--serif); letter-spacing: -.015em; color: #2f7a43; }
+.prose p, .prose li, .prose td, .prose th { font: 500 clamp(16px, 1.2vw, 18px)/1.65 var(--sans); letter-spacing: -.003em; color: #3c4a40; }
 .prose p { margin: 1.1em 0 0; max-width: 46em; } .prose ul { margin: 1.1em 0 0; padding: 0; list-style: none; max-width: 46em; } .prose li { padding-left: 1.8em; position: relative; margin-top: .7em; }
-.prose li::before { content: ""; position: absolute; left: 0; top: .78em; width: .7em; height: .7em; border-radius: 50%; background: #2fb24c; box-shadow: inset -.16em -.16em 0 rgba(0,0,0,.22); }
-.prose strong { font-weight: 400; color: var(--ink); background: linear-gradient(transparent 62%, rgba(214,178,92,.45) 0); }
+.prose li::before { content: ""; position: absolute; left: 0; top: .5em; width: .7em; height: .7em; border-radius: 50%; background: #2fb24c; box-shadow: inset -.16em -.16em 0 rgba(0,0,0,.22); }
+.prose strong { font-weight: 700; color: var(--ink); background: linear-gradient(transparent 62%, rgba(214,178,92,.45) 0); }
 .prose a { color: #2f7a43; text-decoration: none; border-bottom: 2px solid rgba(47,122,67,.35); } .prose a:hover { border-color: #2f7a43; }
-.prose table { width: 100%; margin-top: 1.6em; border-collapse: collapse; } .prose th, .prose td { text-align: left; vertical-align: top; padding: 14px 16px 12px 0; border-bottom: 1px solid var(--line-l); line-height: 1.9; } .prose th { color: var(--ink); font-size: 11px; letter-spacing: .02em; }
+.prose table { width: 100%; margin-top: 1.6em; border-collapse: collapse; } .prose th, .prose td { text-align: left; vertical-align: top; padding: 14px 16px 12px 0; border-bottom: 1px solid var(--line-l); line-height: 1.5; } .prose th { color: var(--ink); font-size: 13px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
 .aside { position: sticky; top: 100px; text-align: center; } .aside img { width: 100%; filter: drop-shadow(0 30px 30px rgba(20,34,26,.25)); }
-.aside-in { border-top: 1px solid var(--line-l); padding-top: 22px; } .aside h2 { margin: 0; font: 400 13px/1.7 var(--serif); } .aside p { margin: 8px 0 18px; font: 400 10.5px/1.8 var(--sans); color: var(--mute-l); }
+.aside-in { border-top: 1px solid var(--line-l); padding-top: 22px; } .aside h2 { margin: 0; font: 800 20px/1.25 var(--serif); letter-spacing: -.02em; } .aside p { margin: 8px 0 18px; font: 500 14.5px/1.5 var(--sans); color: var(--mute-l); }
 /* keyboard focus */
 a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold2); outline-offset: 4px; border-radius: 6px; }
 @media (max-width: 899px), (max-aspect-ratio: 1/1) { .cols { grid-template-columns: 1fr; } .aside { position: static; max-width: 300px; margin: 0 auto; } .prose table { display: block; overflow-x: auto; } .prose th, .prose td { min-width: 9em; } }
 
 /* ---- the one job of the page: the App Store button, on screen from the first second, with a code to scan from a computer ---- */
 .cta { display: flex; align-items: center; gap: clamp(18px, 2vw, 30px); flex-wrap: wrap; margin-top: clamp(24px, 4vh, 42px); }
-.cc .btn.big { font-size: clamp(11px, .95vw, 14px); padding: 1.6em 1.9em 1.45em; background: var(--gold2); box-shadow: 0 5px 0 #8d6a22, 0 26px 50px -18px rgba(214,178,92,.8); }
+.cc .btn.big { font-size: clamp(16px, 1.25vw, 19px); font-weight: 800; padding: 1.15em 1.7em; background: var(--gold2); box-shadow: 0 5px 0 #8d6a22, 0 26px 50px -18px rgba(214,178,92,.8); }
 .cc .btn.big:hover { background: #fff3c9; transform: translateY(-2px); box-shadow: 0 7px 0 #8d6a22, 0 30px 56px -18px rgba(214,178,92,.95); } .cc .btn.big:active { transform: translateY(3px); box-shadow: 0 2px 0 #8d6a22; }
 .qr { display: flex; align-items: center; gap: 14px; text-decoration: none; font: 400 9px/1.9 var(--sans); color: var(--mute-d); text-align: left; }
 .qr img { width: 78px; height: 78px; border-radius: 8px; image-rendering: pixelated; box-shadow: 0 0 0 1px var(--line-d); }
@@ -216,3 +218,12 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold2); outline-o
 .cc .btn.giant { display: flex; justify-content: center; gap: .8em; width: min(100%, 860px); margin: clamp(34px, 6vh, 64px) auto 0; padding: 1.15em 1em 1em; border-radius: 22px; font-size: clamp(16px, 2.6vw, 34px); line-height: 1.3; background: var(--gold2); color: var(--night); box-shadow: 0 8px 0 #8d6a22, 0 40px 80px -24px rgba(214,178,92,.9); text-align: left; }
 .cc .btn.giant svg { width: 1.8em; height: 1.8em; flex: none; } .cc .btn.giant small { display: block; font-size: .42em; letter-spacing: .04em; opacity: .7; margin-top: .5em; }
 .cc .btn.giant:hover { background: #fff3c9; transform: translateY(-3px); box-shadow: 0 11px 0 #8d6a22, 0 46px 90px -24px rgba(214,178,92,1); } .cc .btn.giant:active { transform: translateY(5px); box-shadow: 0 3px 0 #8d6a22; }
+
+/* ---- Clover Case small print and the playable level, sized for the new type ---- */
+.cc .qr { font: 500 13px/1.45 var(--sans); } .cc .fine { font: 600 13px/1.5 var(--sans); letter-spacing: .02em; }
+.cc .pl-tools button { font: 700 14.5px/1 var(--sans); padding: 1em 1.35em; }
+.cc .pl-msg { font: 500 clamp(15px, 1.15vw, 17px)/1.5 var(--sans); min-height: 1.6em; }
+.cc .play.won .pl-msg, .cc #play-level.won .pl-msg { font-weight: 800; font-size: clamp(17px, 1.4vw, 21px); }
+.cc .btn.giant { font-weight: 800; font-size: clamp(21px, 3.1vw, 42px); line-height: 1.08; letter-spacing: -.02em; padding: .85em 1em .8em; }
+.cc .btn.giant small { font-size: .42em; font-weight: 700; letter-spacing: .02em; margin-top: .35em; }
+@media (max-width: 899px), (max-aspect-ratio: 1/1) { .cc .btn.giant { font-size: clamp(17px, 4.9vw, 24px); gap: .6em; } }
