@@ -44,3 +44,43 @@ body.np { --serif: "Fredoka", system-ui, sans-serif; --sans: "Fredoka", system-u
 .np .p { font-weight: 400; font-size: clamp(17px, 1.3vw, 21px); line-height: 1.5; } .np .eyebrow { font-weight: 600; font-size: 12.5px; letter-spacing: .2em; }
 .np .btn, .np .text-link { font-weight: 600; font-size: 15.5px; } .np .brand { font-weight: 700; font-size: 23px; } .np .nav a.l, .np .nav .get { font-weight: 600; font-size: 12.5px; }
 .np .facts b { font-weight: 700; } .np .facts span, .np .phones figcaption { font-weight: 600; font-size: 12px; } .np .qa h3 { font-weight: 600; font-size: clamp(22px, 1.9vw, 28px); } .np .qa p { font-size: 17px; }
+
+/* "Try one level": Noodle Pop's first round in 2D, then the giant App Store button (np-play.js) */
+.try { text-align: center; background: radial-gradient(80% 70% at 50% 40%, #3a1d4f 0%, var(--felt) 55%, var(--night) 100%); }
+.try .eyebrow { justify-content: center; }
+.try .tm { min-height: 2.6em; margin: clamp(16px, 2.4vh, 26px) auto 0; max-width: 34em; font: 600 clamp(15px, 1.3vw, 19px)/1.5 var(--sans); color: var(--gold2); }
+.tcase { position: relative; width: min(100%, 660px); margin: 14px auto 0; padding: clamp(9px, 1.5vw, 20px); border-radius: clamp(18px, 2.6vw, 36px);
+  background: linear-gradient(160deg, #ffb3d1, #ff7fb0 45%, #c2417f); box-shadow: inset 0 3px 0 rgba(255,255,255,.45), inset 0 -5px 0 rgba(90,20,60,.35), 0 30px 60px -24px rgba(0,0,0,.8); }
+.tb { display: grid; grid-template-columns: repeat(11, 1fr); gap: clamp(2px, .4vw, 6px); padding: clamp(6px, 1vw, 14px); border-radius: clamp(12px, 1.7vw, 24px); background: #fff3e8; box-shadow: inset 0 4px 12px rgba(90,20,60,.35); touch-action: none; }
+.tb .h { aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #e9cfc4 0 55%, #f3ddd2 75%); box-shadow: inset 0 3px 5px rgba(90,40,60,.35); display: grid; }
+.tb .h.pv { background: radial-gradient(circle, rgba(255,127,176,.6) 0 45%, #f3ddd2 70%); box-shadow: 0 0 0 2px #ff7fb0; }
+.try .b { display: block; width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 34% 28%, rgba(255,255,255,.9) 0 10%, transparent 24%),
+  radial-gradient(circle at 42% 38%, color-mix(in srgb, var(--c) 65%, white) 0, var(--c) 45%, color-mix(in srgb, var(--c) 60%, black) 100%); box-shadow: 0 2px 3px rgba(60,20,40,.35); }
+.tg .b { display: block; width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 34% 28%, rgba(255,255,255,.9) 0 10%, transparent 24%),
+  radial-gradient(circle at 42% 38%, color-mix(in srgb, var(--c) 65%, white) 0, var(--c) 45%, color-mix(in srgb, var(--c) 60%, black) 100%); }
+.tb [data-p] { cursor: grab; } .tb [data-p] .b { animation: tpop .25s var(--ease); }
+@keyframes tpop { from { transform: scale(.7); } }
+.tt { --m: clamp(22px, 4.2vw, 46px); display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: clamp(14px, 3vw, 40px); min-height: calc(var(--m) * 3.4); margin: clamp(16px, 3vh, 30px) auto 0; }
+.tp { display: grid; gap: 3px; padding: 8px; border: 2px dashed transparent; border-radius: 16px; background: none; cursor: grab; touch-action: none; transition: transform .2s var(--ease); }
+.tp span, .tg span { display: grid; }
+.tp.on { border-color: rgba(255,211,228,.6); background: rgba(255,156,194,.08); } .tp:hover { transform: translateY(-2px); }
+.dragging, .dragging * { cursor: grabbing !important; user-select: none; }
+.tg { position: fixed; left: 0; top: 0; z-index: 99; display: grid; pointer-events: none; filter: drop-shadow(0 14px 14px rgba(0,0,0,.45)); }
+.tc { display: flex; justify-content: center; gap: 12px; margin-top: clamp(10px, 2vh, 20px); }
+.tc button { font: 600 clamp(14px, 1.1vw, 16px)/1 var(--sans); color: var(--cream); background: rgba(255,255,255,.07); border: 1px solid var(--line-d); border-radius: 99px; padding: .8em 1.4em; cursor: pointer; }
+.tc button:hover:not(:disabled) { background: rgba(255,156,194,.18); } .tc button:disabled { opacity: .35; cursor: default; }
+.try .th { margin: 16px auto 0; font: 500 clamp(12px, .95vw, 14px)/1.6 var(--sans); color: var(--mute-d); }
+.tw { position: absolute; inset: 0; display: grid; place-items: center; border-radius: inherit; background: rgba(42,20,54,.55); font: 700 clamp(40px, 8vw, 92px)/1 var(--sans); color: #fff; text-shadow: 0 .06em 0 #c2417f, 0 0 40px rgba(0,0,0,.5);
+  opacity: 0; transform: scale(.6); pointer-events: none; transition: opacity .35s, transform .5s var(--ease); }
+.won .tw { opacity: 1; transform: none; }
+.np-giant { display: flex; align-items: center; justify-content: center; gap: .5em; width: min(100%, 640px); margin: clamp(30px, 5vh, 54px) auto 0; padding: .45em .9em; border-radius: 28px; text-decoration: none;
+  font: 700 clamp(40px, 7vw, 76px)/1 var(--sans); color: #fff; background: #000; border: 3px solid #ff9cc2; box-shadow: 0 8px 0 #a3336a, 0 30px 60px -18px rgba(255,127,176,.8); transition: transform .2s var(--ease), box-shadow .2s; }
+.np-giant svg { width: 1.05em; height: 1.05em; flex: none; margin-top: -.1em; }
+.np-giant span { display: flex; flex-direction: column; align-items: flex-start; gap: .08em; text-align: left; }
+.np-giant small { font-size: .34em; font-weight: 500; color: #e6e6e6; }
+.np-giant:hover { transform: translateY(-3px); box-shadow: 0 11px 0 #a3336a, 0 34px 64px -18px rgba(255,127,176,.95); } .np-giant:active { transform: translateY(5px); box-shadow: 0 3px 0 #a3336a; }
+.won .np-giant { animation: npglow 1.4s ease-in-out infinite; }
+@keyframes npglow { 50% { box-shadow: 0 8px 0 #a3336a, 0 0 0 10px rgba(255,156,194,.25), 0 30px 80px -10px rgba(255,156,194,1); transform: scale(1.03); } }
+.try .fine { margin-top: 18px; font-size: 13px; }
+@media (max-width: 560px) { .tcase { padding: 7px; border-radius: 16px; } .tb { padding: 5px; gap: 2px; } .np-giant { border-radius: 20px; } }
+@media (prefers-reduced-motion: reduce) { .won .np-giant { animation: none; } }
