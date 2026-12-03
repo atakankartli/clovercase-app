@@ -192,3 +192,44 @@ a:focus-visible, .btn:focus-visible { outline: 3px solid var(--gold2); outline-o
 .fine { margin: 22px 0 0; font: 400 9px/1.8 var(--sans); letter-spacing: .04em; color: #7f9385; }
 .finale .cta { justify-content: center; }
 @media (max-width: 899px), (max-aspect-ratio: 1/1) { .qr { display: none; } .cta { justify-content: center; margin-top: 18px; } .fine { margin-top: 14px; } }
+
+/* "Try one level": the app's welcome round in 2D, then the giant App Store button */
+.try { text-align: center; background: radial-gradient(80% 70% at 50% 40%, #173322 0%, var(--felt) 55%, var(--night) 100%); }
+.try .eyebrow { justify-content: center; }
+.try .tm { min-height: 2.6em; margin: clamp(16px, 2.4vh, 26px) auto 0; max-width: 34em; font: 400 clamp(10px, .9vw, 13px)/1.7 var(--sans); color: var(--gold2); }
+.tcase { position: relative; width: min(100%, 660px); margin: 14px auto 0; padding: clamp(10px, 1.6vw, 22px); border-radius: clamp(16px, 2.4vw, 34px);
+  background: linear-gradient(160deg, #2f7a45, #1c5230 55%, #133b23); box-shadow: inset 0 2px 0 rgba(255,255,255,.18), inset 0 -4px 0 rgba(0,0,0,.35), 0 0 0 2px #0c2416, 0 30px 60px -24px rgba(0,0,0,.8); }
+.tb { display: grid; grid-template-columns: repeat(11, 1fr); gap: clamp(2px, .4vw, 6px); padding: clamp(6px, 1vw, 14px); border-radius: clamp(10px, 1.5vw, 22px); background: #0f2e1b; box-shadow: inset 0 4px 12px rgba(0,0,0,.6); touch-action: none; }
+.tb .h { aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle at 50% 40%, #071a0e 0 55%, #0b2415 75%); box-shadow: inset 0 3px 5px rgba(0,0,0,.7); display: grid; }
+.tb .h.pv { background: radial-gradient(circle, rgba(241,217,152,.55) 0 45%, #0b2415 70%); box-shadow: 0 0 0 2px rgba(241,217,152,.6); }
+.b { display: block; width: 100%; height: 100%; border-radius: 50%; background: radial-gradient(circle at 34% 28%, rgba(255,255,255,.85) 0 9%, transparent 22%),
+  radial-gradient(circle at 42% 38%, color-mix(in srgb, var(--c) 70%, white) 0, var(--c) 42%, color-mix(in srgb, var(--c) 55%, black) 100%); box-shadow: 0 2px 3px rgba(0,0,0,.45); }
+.tb [data-p] { cursor: grab; }
+.tb [data-p] .b { animation: tpop .25s var(--ease); }
+@keyframes tpop { from { transform: scale(.7); } }
+.tt { --m: clamp(22px, 4.2vw, 46px); display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: clamp(14px, 3vw, 40px); min-height: calc(var(--m) * 3.4); margin: clamp(16px, 3vh, 30px) auto 0; }
+.tp { display: grid; gap: 3px; padding: 8px; border: 2px dashed transparent; border-radius: 14px; background: none; cursor: grab; touch-action: none; transition: transform .2s var(--ease); }
+.tp span { display: grid; }
+.tp.on { border-color: rgba(241,217,152,.55); background: rgba(241,217,152,.06); }
+.tp:hover { transform: translateY(-2px); }
+.dragging, .dragging * { cursor: grabbing !important; user-select: none; }
+.tg { position: fixed; left: 0; top: 0; z-index: 99; display: grid; pointer-events: none; filter: drop-shadow(0 14px 14px rgba(0,0,0,.5)); }
+.tg span { display: grid; }
+.tc { display: flex; justify-content: center; gap: 12px; margin-top: clamp(10px, 2vh, 20px); }
+.tc button { font: 400 clamp(10px, .85vw, 12px)/1 var(--sans); color: var(--cream); background: rgba(255,255,255,.06); border: 1px solid var(--line-d); border-radius: 10px; padding: 1.1em 1.4em .95em; cursor: pointer; }
+.tc button:hover:not(:disabled) { background: rgba(241,217,152,.14); } .tc button:disabled { opacity: .35; cursor: default; }
+.try .th { margin: 16px auto 0; font: 400 clamp(8px, .7vw, 10px)/1.8 var(--sans); color: var(--mute-d); }
+.tw { position: absolute; inset: 0; display: grid; place-items: center; font: 400 clamp(26px, 6vw, 72px)/1 var(--sans); color: var(--gold2); text-shadow: 0 .1em 0 #5a4313, 0 0 40px rgba(0,0,0,.7); opacity: 0; transform: scale(.6); pointer-events: none; transition: opacity .35s, transform .5s var(--ease); background: rgba(6,16,10,.62); border-radius: inherit; }
+.won .tw { opacity: 1; transform: none; }
+.won .tb { filter: brightness(1.12); }
+.giant { display: flex; align-items: center; justify-content: center; gap: .55em; width: min(100%, 640px); margin: clamp(30px, 5vh, 54px) auto 0; padding: .55em .9em; border-radius: 26px; text-decoration: none;
+  font: 400 clamp(28px, 5.4vw, 56px)/1 var(--sans); color: #fff; background: #000; border: 3px solid var(--gold2); box-shadow: 0 8px 0 #8d6a22, 0 30px 60px -18px rgba(214,178,92,.75); transition: transform .2s var(--ease), box-shadow .2s; }
+.giant svg { width: 1.25em; height: 1.25em; flex: none; margin-top: -.12em; }
+.giant span { display: flex; flex-direction: column; align-items: flex-start; gap: .32em; text-align: left; }
+.giant small { font-size: .3em; letter-spacing: .04em; color: #d9d9d9; }
+.giant:hover { transform: translateY(-3px); box-shadow: 0 11px 0 #8d6a22, 0 34px 64px -18px rgba(214,178,92,.9); } .giant:active { transform: translateY(5px); box-shadow: 0 3px 0 #8d6a22; }
+.won .giant { animation: tglow 1.4s ease-in-out infinite; }
+@keyframes tglow { 50% { box-shadow: 0 8px 0 #8d6a22, 0 0 0 10px rgba(241,217,152,.25), 0 30px 80px -10px rgba(241,217,152,1); transform: scale(1.03); } }
+.try .fine { margin-top: 18px; }
+@media (max-width: 560px) { .tcase { padding: 7px; border-radius: 14px; } .tb { padding: 5px; gap: 2px; } .giant { border-radius: 18px; padding: .6em .7em; } }
+@media (prefers-reduced-motion: reduce) { .won .giant { animation: none; } }
