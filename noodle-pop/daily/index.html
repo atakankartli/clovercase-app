@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noodle Pop Daily – a free Kanoodle-style ball puzzle you can play in your browser</title>
+<meta name="description" content="Play today's Noodle Pop Daily in your browser: drag, turn and flip candy-ball pieces until every hole is filled. A new puzzle every day, the same for everyone. Free, no sign-up.">
+<link rel="canonical" href="https://www.clovercase.app/noodle-pop/daily/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.clovercase.app/noodle-pop/daily/">
+<meta property="og:title" content="Noodle Pop Daily: today's ball puzzle">
+<meta property="og:description" content="A new Kanoodle-style ball puzzle every day, the same for everyone. Play it in your browser.">
+<meta property="og:image" content="https://www.clovercase.app/noodle-pop/img/noodle-pop-kanoodle-puzzle-gameplay-iphone.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6840720813">
+<meta name="theme-color" content="#150a1f">
+<link rel="icon" href="../img/noodle-pop-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"VideoGame","name":"Noodle Pop Daily","url":"https://www.clovercase.app/noodle-pop/daily/","genre":"Puzzle","gamePlatform":"Web browser","applicationCategory":"GameApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Person","name":"Ali Atakan Kartlı"},"description":"A daily Kanoodle-style ball puzzle for the browser: fit five candy-ball pieces into a 5 by 4 case."}
+</script>
+<link rel="stylesheet" href="../../site.css">
+<link rel="stylesheet" href="../np.css">
+<style>
+  body.np { min-height: 100vh; min-height: 100svh; background: radial-gradient(80% 60% at 50% 40%, #4a2463 0%, #2a1440 40%, var(--night) 85%); }
+  .dly { width: min(100% - 32px, 900px); margin: 0 auto; padding: 18px 0 40px; text-align: center; }
+  .dly-top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .dly-top a { display: flex; align-items: center; gap: 10px; text-decoration: none; font: 700 20px/1 var(--sans); color: var(--cream); }
+  .dly-top img { width: 34px; height: 34px; border-radius: 9px; }
+  .dly-streak { font: 600 14px/1 var(--sans); color: var(--gold2); background: rgba(255,156,194,.14); padding: .6em 1em; border-radius: 99px; }
+  .dly h1 { margin: 18px 0 4px; font: 700 clamp(28px, 5vw, 46px)/1.05 var(--sans); color: var(--cream); }
+  .dly h1 em { font-style: normal; color: var(--gold2); }
+  .dly .npd-date { margin-top: 8px; }
+  .dly .npd { margin-top: 18px; }
+  .npd-tools .dly-share { display: none; margin-top: 4px; font: 700 18px/1 var(--sans); color: #2a1436; background: #ffd3e4; border: 0; border-radius: 99px; padding: .8em 1.5em; cursor: pointer; }
+  
+  .dly-how { max-width: 36em; margin: 26px auto 0; font: 400 15px/1.6 var(--sans); color: var(--mute-d); }
+  .dly-how a { color: var(--gold2); }
+  .dly-foot { margin-top: 28px; font: 400 12px/1.7 var(--sans); color: #9c8aa9; }
+  .dly-foot a { color: #d3c3de; }
+</style>
+</head>
+<body class="np">
+<main class="dly">
+  <div class="dly-top">
+    <a href="../"><img src="../img/noodle-pop-icon.png" alt="" width="34" height="34">Noodle Pop</a>
+    <span class="dly-streak" aria-live="polite"></span>
+  </div>
+  <h1>Noodle Pop <em>Daily</em></h1>
+  <p id="daily" style="margin:0"><span class="npd-date"></span></p>
+  <div class="npd" id="np-daily" data-img="/noodle-pop/img/">
+    <div class="npd-board" aria-label="Puzzle board, 5 by 4 holes"></div>
+    <div class="npd-tray" aria-label="Pieces"></div>
+    <p class="npd-msg" aria-live="polite"></p>
+    <div class="npd-tools"><button type="button" data-act="turn">Turn</button><button type="button" data-act="flip">Flip</button><button type="button" data-act="reset">Start over</button><button type="button" class="dly-share">Share my time</button></div>
+    <a class="btn npgiant" href="https://apps.apple.com/app/id6840720813"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.05 12.54c-.03-2.9 2.37-4.3 2.48-4.37-1.350-1.98-3.46-2.25-4.2-2.28-1.79-.18-3.5 1.05-4.4 1.05-.91 0-2.31-1.03-3.8-1-1.95.03-3.76 1.14-4.76 2.88-2.03 3.52-.52 8.73 1.46 11.59.97 1.4 2.12 2.97 3.63 2.91 1.46-.06 2.01-.94 3.77-.94s2.26.94 3.8.91c1.57-.03 2.56-1.42 3.52-2.83 1.11-1.62 1.57-3.2 1.59-3.28-.03-.02-3.05-1.17-3.09-4.64zM14.16 4c.8-.98 1.35-2.33 1.2-3.69-1.16.05-2.57.78-3.4 1.75-.74.86-1.4 2.25-1.22 3.57 1.3.1 2.62-.66 3.42-1.630z"/></svg><span>Get the full game<small>Free on iPhone · 200 levels · daily puzzle with a leaderboard</small></span></a>
+  </div>
+  <p class="dly-how">Drag the candy-ball pieces into the case until no hole is left. Tap a piece to turn it, use Flip to mirror it, and tap a placed piece to take it back. A new puzzle comes every day at midnight, the same for everyone. Free, no sign-up.</p>
+  <p class="dly-foot">Noodle Pop is a Kanoodle-style puzzle by Ali Atakan Kartlı. Kanoodle is a registered trademark of Educational Insights; Noodle Pop is not affiliated with Educational Insights. · <a href="../">About Noodle Pop</a> · <a href="../../">Clover Case</a></p>
+</main>
+<script src="../np-play.js"></script>
+<script>
+(() => {
+  const root = document.getElementById('np-daily'), streakEl = document.querySelector('.dly-streak'), share = document.querySelector('.dly-share');
+  const day = d => `${d.getFullYear()}-${d.getMonth() + 1}-${d.getDate()}`;
+  const get = (k, v) => { try { return JSON.parse(localStorage.getItem(k)) ?? v; } catch (_) { return v; } };
+  const set = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} };
+  const show = () => { const s = get('npd-streak', { n: 0, last: '' }); const y = new Date(); y.setDate(y.getDate() - 1); const live = s.last === day(new Date()) || s.last === day(y); streakEl.textContent = live && s.n ? `🔥 ${s.n}-day streak` : 'Day 1'; };
+  let secs = 0;
+  root.addEventListener('npd:solved', e => {
+    secs = e.detail.seconds; const today = day(new Date()), y = new Date(); y.setDate(y.getDate() - 1);
+    const s = get('npd-streak', { n: 0, last: '' });
+    if (s.last !== today) { s.n = s.last === day(y) ? s.n + 1 : 1; s.last = today; set('npd-streak', s); }
+    show(); share.style.display = 'inline-block';
+  });
+  share.addEventListener('click', async () => {
+    const d = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric' }), s = get('npd-streak', { n: 1 });
+    const text = `Noodle Pop Daily ${d}: solved in ${secs} s 🍬 (streak ${s.n})\nhttps://www.clovercase.app/noodle-pop/daily/`;
+    try { if (navigator.share) { await navigator.share({ text }); return; } } catch (_) { return; }
+    try { await navigator.clipboard.writeText(text); share.textContent = 'Copied!'; setTimeout(() => share.textContent = 'Share my time', 1600); } catch (_) {}
+  });
+  show();
+})();
+</script>
+</body>
+</html>

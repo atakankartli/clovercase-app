@@ -57,13 +57,14 @@
       const s = Math.max(1, Math.round((Date.now() - t0) / 1000));
       msg.textContent = `Popped in ${s} s! Tomorrow brings a new one, and the app has 200 more levels plus its own daily puzzle.`;
       try { localStorage.setItem('npd-solved', dayKey); } catch (_) {}
+      root.dispatchEvent(new CustomEvent('npd:solved', { detail: { seconds: s, day: dayKey } }));
     } else msg.textContent = 'Fill every hole. Tap a piece to turn it.';
   };
   const turn = f => { if (!sel || won) return; const back = sel.at; if (back) toTray(sel); sel.cs = f(sel.cs); draw(sel); if (back && fits(sel, back[0], back[1])) put(sel, back[0], back[1]); check(); };
   const reset = () => {
     won = false; root.classList.remove('won'); t0 = Date.now(); grid = Array.from({ length: H }, () => Array(W).fill(null));
     tray.innerHTML = ''; board.querySelectorAll('.npd-p').forEach(e => e.remove()); document.querySelectorAll('body > .npd-p').forEach(e => e.remove());
-    pieces = shapes.map((cs, i) => { const el = document.createElement('div'); el.className = 'npd-p'; el.style.setProperty('--img', `url(img/ball-${balls[i]}.webp)`); el.setAttribute('role', 'button'); el.setAttribute('aria-label', 'Puzzle piece'); const p = { id: i + 1, cs: cs.map(c => c.slice()), el, at: null }; draw(p); tray.appendChild(el); el.addEventListener('pointerdown', e => grab(e, p)); return p; });
+    pieces = shapes.map((cs, i) => { const el = document.createElement('div'); el.className = 'npd-p'; el.style.setProperty('--img', `url(${root.dataset.img || 'img/'}ball-${balls[i]}.webp)`); el.setAttribute('role', 'button'); el.setAttribute('aria-label', 'Puzzle piece'); const p = { id: i + 1, cs: cs.map(c => c.slice()), el, at: null }; draw(p); tray.appendChild(el); el.addEventListener('pointerdown', e => grab(e, p)); return p; });
     select(pieces[0]); check();
   };
   let drag = null;
