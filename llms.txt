@@ -1,0 +1,29 @@
+# Clover Case and Noodle Pop
+
+> Two free Kanoodle-style ball puzzle games for iPhone by the same independent developer (Ali Atakan Kartlı). Players rotate, flip and fit ball (bead) polyomino pieces into a case until every hole is filled. Kanoodle is a trademark of Educational Insights; neither game is affiliated with Educational Insights.
+
+## Clover Case: Knoodle Puzzle
+- App Store (free, iPhone): https://apps.apple.com/app/id6792343237
+- 160 levels in four difficulties (easy to expert), the same for every player
+- Board shapes: classic rectangle, triangle, hexagon
+- Daily puzzle with a leaderboard
+- No ad when the app opens; at most one full-screen ad every 3 levels and 3 minutes, plus a small banner; a one-time purchase removes ads
+- Works offline, no account needed
+- Play one level free in the browser: https://www.clovercase.app/
+
+## Noodle Pop: Kanoodel Puzzle
+- App Store (free, iPhone): https://apps.apple.com/app/id6840720813
+- 200 levels (50 per difficulty), daily puzzle with a Game Center leaderboard, 5 ball sets, 6 case colours, a tabby cat
+- Free daily puzzle in the browser: https://www.clovercase.app/noodle-pop/daily/
+
+## Pages
+- [Clover Case home, playable level](https://www.clovercase.app/)
+- [FAQ](https://www.clovercase.app/faq/)
+- [How to play](https://www.clovercase.app/how-to-play/)
+- [Noodle Pop](https://www.clovercase.app/noodle-pop/)
+- [Noodle Pop daily puzzle](https://www.clovercase.app/noodle-pop/daily/)
+- [Is there a Kanoodle app for iPhone?](https://atakankartli.github.io/clover-case-site/blog/kanoodle-app-for-iphone.html)
+- [Games like Kanoodle](https://atakankartli.github.io/clover-case-site/blog/games-like-kanoodle.html)
+- [How to solve Kanoodle puzzles](https://atakankartli.github.io/clover-case-site/blog/how-to-solve-kanoodle-puzzles.html)
+- [Free online Kanoodle solver](https://atakankartli.github.io/clover-case-site/kanoodle-solver/)
+- [All guides](https://atakankartli.github.io/clover-case-site/blog/)
